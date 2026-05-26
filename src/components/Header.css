@@ -1,0 +1,65 @@
+.header {
+  position: sticky;
+  top: 0;
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-color);
+  z-index: 100;
+  padding: 20px 0;
+  transition: background-color 0.3s;
+}
+
+[data-theme="light"] .header {
+  background: rgba(248, 250, 252, 0.95);
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.nav {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.nav a {
+  transition: color 0.3s;
+  font-size: 0.95rem;
+}
+
+.nav a:hover {
+  color: var(--accent-primary);
+}
+
+.theme-toggle {
+  background: none;
+  color: inherit;
+  font-size: 1.3rem;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.3s;
+}
+
+.theme-toggle:hover {
+  background: var(--card-bg);
+}
+
+@media (max-width: 768px) {
+  .nav {
+    gap: 20px;
+    font-size: 0.85rem;
+  }
+}
